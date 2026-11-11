@@ -1,0 +1,19 @@
+apiVersion: v1
+entries:
+  teemii:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-11-11T16:07:34.403631258Z"
+    description: Teemii (lector y gestor de mangas) en Kubernetes
+    digest: 6b75668de8a56d6a61e5983123cb84028dd779fc05dc7d7f4d494310d32783b0
+    home: https://github.com/evervegasuazo-una/teemii-charts
+    icon: https://raw.githubusercontent.com/dokkaner/teemii/master/app/public/assets/icons/logo.png
+    keywords:
+    - teemii
+    - manga
+    name: teemii
+    type: application
+    urls:
+    - https://evervegasuazo-una.github.io/teemii-charts/teemii-0.0.1.tgz
+    version: 0.0.1
+generated: "2026-11-11T16:07:34.403015229Z"
